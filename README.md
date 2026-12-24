@@ -4,7 +4,7 @@
   <img src="https://www.gitskins.com/api/section/hero?username=sejed-dev&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F222610911%3Fu%3D6b3daf4cb3db6336e5a9ea14543a54513f0db54b%26v%3D4" alt="sejed-dev hero visual" />
 </p>
 
-**Sejed** · Frontend or full-stack engineer
+**Sejed** · Full-stack engineer
 
 ## More about me:
 
