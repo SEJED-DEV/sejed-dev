@@ -1,0 +1,36 @@
+name: Refresh contribution animation
+
+on:
+  schedule:
+    - cron: "17 2 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "README.md"
+      - ".github/workflows/contribution-snake.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Generate contribution animation
+        uses: Platane/snk@v3
+        with:
+          github_user_name: SEJED-DEV
+          outputs: |
+            dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=111111&color_dots=EEEEEE,DDDDDD,AAAAAA,666666,222222
+
+      - name: Commit updated animation
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "chore: refresh contribution animation"
+          file_pattern: "assets/github-contribution-grid-snake.svg"
+          create_branch: false
