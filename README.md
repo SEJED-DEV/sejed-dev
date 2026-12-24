@@ -95,4 +95,3 @@
   <img src="assets/github-contribution-grid-snake.svg" alt="GitHub contribution snake animation" width="100%" />
 </p>
 
-<p align="center"><sub>Building, breaking, learning, and building again.</sub></p>
