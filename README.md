@@ -1,97 +1,107 @@
-# Hey, I'm Sejed 👋
-
-<h1 align="center">
-  Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30" width="30" alt="Developer animation" /> I'm Sejed
-</h1>
+## Learning log
 
 <p align="center">
-  <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Animated developer banner" width="100%" />
+  <img src="https://www.gitskins.com/api/section/hero?username=sejed-dev&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F222610911%3Fu%3D6b3daf4cb3db6336e5a9ea14543a54513f0db54b%26v%3D4" alt="sejed-dev hero visual" />
 </p>
+
+**Sejed** · Frontend or full-stack engineer
+
+## Currently learning
+
+> Main profile: @TSSEJED
+
+**Learning next**
+
+- TypeScript
+- JavaScript
+- Python
+
+🏢 Working at **@Cortex-HQ-Core @BitePass-Foundation** · 👥 **3** followers · **2** following
+
+## Tools I’m practicing
 
 <p align="center">
-  <a href="https://sejed.dev">Portfolio</a> ·
-  <a href="https://github.com/SEJED-DEV">GitHub</a> ·
-  <a href="https://www.instagram.com/http.sejed.official/">Instagram</a> ·
-  <a href="mailto:support@sejed.dev">Email</a>
+  <img src="https://www.gitskins.com/api/section/stack?username=sejed-dev&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F222610911%3Fu%3D6b3daf4cb3db6336e5a9ea14543a54513f0db54b%26v%3D4" alt="sejed-dev stack visual" />
 </p>
 
-## 📌 About Me
+## Projects in progress
 
-- Independent developer from Tunisia.
-- Building full-stack applications, APIs, automation tools, and community platforms.
-- Interested in software engineering, cybersecurity, and system design.
-- Currently exploring machine learning and deeper security concepts.
+<details>
+<summary><b>Nova-ERLC-Manager</b> · JavaScript</summary>
 
-## 🚀 Featured Projects
+A premium, feature-rich Discord bot designed for ER:LC Private Servers. Includes advanced session management, staff infraction/promotion tracking, automated vote systems, and live server dashboards via the PRC API.<br/>
+⭐ 11 · 🍴 19
+
+[View repository](https://github.com/SEJED-DEV/Nova-ERLC-Manager)
+</details>
+
+<details>
+<summary><b>Discord-ModMail-Bot</b> · Python</summary>
+
+Advanced Discord Modmail Infrastructure with Session Persistence, Automated Transcripts, and Inline Attachment Rendering.<br/>
+⭐ 5 · 🍴 0
+
+[View repository](https://github.com/SEJED-DEV/Discord-ModMail-Bot)
+</details>
+
+<details>
+<summary><b>nexus-transcripts</b> · HTML</summary>
+
+🌌 A premium, interactive, and next-generation HTML transcript generation library for Discord channels.<br/>
+⭐ 5 · 🍴 0
+
+[View repository](https://github.com/SEJED-DEV/nexus-transcripts)
+</details>
+
+<details>
+<summary><b>sejed-portfolio</b> · JavaScript</summary>
+
+🌌 High-performance, glassmorphic Next.js developer portfolio. Featuring zero-render hardware cursor tracking, interactive Discord bot simulators, responsive vector flag assets, and custom responsive layouts.<br/>
+⭐ 6 · 🍴 0
+
+[View repository](https://github.com/SEJED-DEV/sejed-portfolio)
+</details>
+
+<details>
+<summary><b>Cortex-QuranBot</b> · JavaScript</summary>
+
+Cortex QuranBot is an advanced Discord bot for Quran recitation, Azkar, prayer times, and Islamic radio streaming with a control panel and stable voice.<br/>
+⭐ 4 · 🍴 0
+
+[View repository](https://github.com/cortexhqcore/Cortex-QuranBot)
+</details>
+
+<details>
+<summary><b>digital-akhi-bot</b> · TypeScript</summary>
+
+A production-grade, secure, and resilient Discord bot designed for Islamic communities. Powered by Cortex HQ and developed by Sejed TRABELSSI.<br/>
+⭐ 5 · 🍴 0
+
+[View repository](https://github.com/SEJED-DEV/digital-akhi-bot)
+</details>
+
+## Progress so far
+
+- **Current streak:** 3 days
+- **Longest streak:** 12 days
+- **Active days:** 124 days
 
 <p align="center">
-  <a href="https://cortexhq.net"><strong>CortexHQ</strong></a> &nbsp;·&nbsp;
-  <a href="https://phoenixrp.online"><strong>Phoenix RP</strong></a> &nbsp;·&nbsp;
-  <a href="https://github.com/SEJED-DEV"><strong>More on GitHub</strong></a>
+  <img src="https://www.gitskins.com/api/section/stats?username=sejed-dev&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F222610911%3Fu%3D6b3daf4cb3db6336e5a9ea14543a54513f0db54b%26v%3D4" alt="sejed-dev stats visual" />
 </p>
 
-| Project | Description |
-| --- | --- |
-| [CortexHQ](https://cortexhq.net) | Community platform and connected tooling. |
-| [Phoenix RP](https://phoenixrp.online) | Website and systems for a Tunisian FiveM roleplay community. |
-| TSSEJED COMPANY | Web and application development. |
-
-## 📊 GitHub Stats & Activity
+## Learning streak
 
 <p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&utm_medium=readme&utm_campaign=header_image&utm_content=sejed-dev"><img src="https://www.gitskins.com/api/section/stats?username=SEJED-DEV&theme=github-dark&mode=dark" alt="Sejed's GitHub stats" width="49%" /></a>
-  <img src="https://streak-stats.demolab.com/?user=SEJED-DEV&theme=github-dark&hide_border=true&background=0D1117&ring=FFFFFF&fire=AAAAAA&currStreakLabel=FFFFFF&sideLabels=AAAAAA&dates=777777" alt="Sejed's GitHub streak" width="49%" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=sejed-dev&theme=zen" alt="sejed-dev contribution activity" />
 </p>
+
+## Say hello
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=SEJED-DEV&theme=github-dark&mode=dark" alt="Most used languages" width="80%" />
+  <img src="https://www.gitskins.com/api/section/social?username=sejed-dev&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F222610911%3Fu%3D6b3daf4cb3db6336e5a9ea14543a54513f0db54b%26v%3D4" alt="sejed-dev social visual" />
 </p>
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=SEJED-DEV&theme=github-dark&mode=dark" alt="GitHub contribution heatmap" width="100%" />
-</p>
-
-## 🛠️ Languages & Tools
-
-### Programming Languages
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="44" height="44" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="44" height="44" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="44" height="44" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/lua/lua-original.svg" alt="Lua" width="44" height="44" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="44" height="44" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="44" height="44" />
-</p>
-
-### Frontend & Backend
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="44" height="44" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" alt="Next.js" width="44" height="44" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="44" height="44" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="44" height="44" />
-</p>
-
-### Databases & Infrastructure
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="44" height="44" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="44" height="44" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="44" height="44" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="44" height="44" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="44" height="44" />
-</p>
-
-## 🔗 Connect with Me
-
-<p align="center">
-  <a href="https://sejed.dev">sejed.dev</a> ·
-  <a href="https://www.instagram.com/http.sejed.official/">Instagram</a> ·
-  <a href="mailto:support@sejed.dev">Email</a>
-</p>
-
-<p align="center">
-  <img src="assets/github-contribution-grid-snake.svg" alt="GitHub contribution snake animation" width="100%" />
-</p>
+<a href="https://github.com/sejed-dev">GitHub</a>
+<a href="https://www.instagram.com/sejed.dev">Instagram</a>
 
