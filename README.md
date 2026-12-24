@@ -1,4 +1,4 @@
-## Learning log
+## ❤️
 
 <p align="center">
   <img src="https://www.gitskins.com/api/section/hero?username=sejed-dev&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F222610911%3Fu%3D6b3daf4cb3db6336e5a9ea14543a54513f0db54b%26v%3D4" alt="sejed-dev hero visual" />
@@ -6,7 +6,7 @@
 
 **Sejed** · Frontend or full-stack engineer
 
-## Currently learning
+## More about me:
 
 > Main profile: @TSSEJED
 
@@ -16,7 +16,7 @@
 - JavaScript
 - Python
 
-🏢 Working at **@Cortex-HQ-Core @BitePass-Foundation** · 👥 **3** followers · **2** following
+🏢 Working at [cortexhq.net](https://www.cortexhq.net)
 
 ## Tools I’m practicing
 
