@@ -28,6 +28,11 @@ jobs:
           outputs: |
             dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=111111&color_dots=EEEEEE,DDDDDD,AAAAAA,666666,222222
 
+      - name: Place generated animation in assets
+        run: |
+          mkdir -p assets
+          cp dist/github-contribution-grid-snake.svg assets/github-contribution-grid-snake.svg
+
       - name: Commit updated animation
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
